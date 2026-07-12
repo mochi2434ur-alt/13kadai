@@ -6,8 +6,8 @@
   <style>
     body {
       margin: 0;
-      font-family: sans-serif;
       background: #faf7f2;
+      font-family: sans-serif;
     }
 
     /* 画像を重ねるための箱 */
@@ -17,53 +17,27 @@
       height: 534px;
     }
 
-    /* 背景・窓・蝶・文字すべて絶対配置 */
-    .stage img, .text {
+    .stage img, .text-box, .text {
       position: absolute;
     }
 
-    /* ピンク文字 */
-    .text {
+    /* 背景（後ろ） */
+    .bg-back {
+      left: 0;
+      top: 0;
+      width: 960px;
+      height: 534px;
+    }
+
+    /* 窓（背景の上） */
+    .bg-front {
+      left: 0;
+      top: 0;
+      width: 960px;
+      height: 534px;
+    }
+
+    /* 文字の後ろの薄い枠（背景パネル） */
+    .text-box {
       top: 20px;
       left: 20px;
-      color: #ff66aa;
-      font-size: 28px;
-      font-weight: bold;
-      line-height: 1.5;
-    }
-
-    /* ちょうちょ */
-    .butterfly {
-      width: 80px;
-    }
-
-    .b1 { left: 200px; top: 300px; }
-    .b2 { left: 400px; top: 250px; }
-    .b3 { left: 600px; top: 320px; }
-  </style>
-</head>
-<body>
-
-  <div class="stage">
-
-    <!-- ① 背景（いちばん後ろ） -->
-    <img src="bg0.png" alt="背景">
-
-    <!-- ② 窓（背景の上） -->
-    <img src="bg1.png" alt="窓">
-
-    <!-- ③ ちょうちょ（窓の上） -->
-    <img src="butterfly.gif" class="butterfly b1">
-    <img src="butterfly.gif" class="butterfly b2">
-    <img src="butterfly.gif" class="butterfly b3">
-
-    <!-- ④ ピンク文字（最前面） -->
-    <div class="text">
-      ぽかぽか陽気の穏やかな朝<br>
-      花畑では、蝶々がのんびり飛んでいます
-    </div>
-
-  </div>
-
-</body>
-</html>
